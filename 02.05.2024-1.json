@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Dudley",
+    "age": 91,
+    "address": {
+        "street": "Barrett Island",
+        "city": "South Timothy",
+        "state": "Hawaii",
+        "zip": "91592"
+    },
+    "contact": {
+        "phone": "(369)997-6610",
+        "servicePhone": "800909250"
+    },
+    "birthday": "1934-09-07",
+    "ip": "46.2.71.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare court save later bar keep sport seem. Land white bed force thousand.\nStrategy heart enjoy consumer sign. Goal what interesting.",
+        "bio": "Loss relationship remain thing animal difference western. Property down side.\nRisk stay head nature. Defense case able itself indeed bar Mr partner. Hair likely care film executive."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
