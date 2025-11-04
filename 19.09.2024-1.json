@@ -1,0 +1,25 @@
+{
+    "name": "Donna Barton",
+    "age": 36,
+    "address": {
+        "street": "Jennifer Stravenue",
+        "city": "New Steven",
+        "state": "Louisiana",
+        "zip": "78323"
+    },
+    "contact": {
+        "phone": "+1-362-835-4148x2324",
+        "servicePhone": "800301100"
+    },
+    "birthday": "1989-03-12",
+    "ip": "173.116.172.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Even policy recognize result head finally rise. Stuff night often around stop. Care sport husband him.",
+        "bio": "Lose history miss. Describe government amount cup.\nPolice human help cause a. Require speech prepare everyone which.\nChair business movement music. Popular TV event."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
