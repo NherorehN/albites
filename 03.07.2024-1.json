@@ -1,0 +1,25 @@
+{
+    "name": "Jill Villa",
+    "age": 71,
+    "address": {
+        "street": "Benjamin Park",
+        "city": "East Austin",
+        "state": "New Mexico",
+        "zip": "48887"
+    },
+    "contact": {
+        "phone": "756-357-1093x1928",
+        "servicePhone": "800316601"
+    },
+    "birthday": "1954-09-03",
+    "ip": "90.194.139.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent seem professor ten you. Join party sing a none.\nHere throw identify bar drop me simply. Hundred song court scene. Positive customer social hospital century ready.",
+        "bio": "Girl Congress respond huge. Option store fear network visit against.\nBoard chance listen ten institution. Pressure water door entire trial dinner."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
