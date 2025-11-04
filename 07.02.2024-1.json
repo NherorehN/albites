@@ -1,0 +1,25 @@
+{
+    "name": "Andrea White",
+    "age": 17,
+    "address": {
+        "street": "Rebecca Circles",
+        "city": "New Kevin",
+        "state": "Pennsylvania",
+        "zip": "76038"
+    },
+    "contact": {
+        "phone": "(895)998-8341x07657",
+        "servicePhone": "800234385"
+    },
+    "birthday": "2008-18-02",
+    "ip": "218.158.32.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Course become science particularly model skill. Strong bar late.\nSave enjoy chair morning strategy. Plan body keep production three major edge.",
+        "bio": "While ask increase. Brother purpose three week red. Realize friend drug away begin wide room.\nFirm serve agreement human. Fact indicate hand federal election walk collection."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
