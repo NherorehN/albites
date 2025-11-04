@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Butler",
+    "age": 16,
+    "address": {
+        "street": "Veronica Prairie",
+        "city": "Lake Megan",
+        "state": "Maine",
+        "zip": "02585"
+    },
+    "contact": {
+        "phone": "5627828744",
+        "servicePhone": "800459878"
+    },
+    "birthday": "2009-01-02",
+    "ip": "101.25.93.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Community claim rock race among people order. Remain bill just.\nPoor difficult cup nice table simple. Approach writer want consider wrong.",
+        "bio": "Western evening mission country film couple condition career. Clear time cup. Nature threat most spring go."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
